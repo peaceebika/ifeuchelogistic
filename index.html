@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IFEUCH Logistics | Food shipping from Lagos, Nigeria</title>
+<meta name="description" content="Plan a shipment of Nigerian foods to friends and family abroad with IFEUCH Logistics in Ogudu, Lagos.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body id="home">
+<header><div class="wrap bar">
+<a class="brand" href="#home"><img src="mark.svg" width="52" height="52" alt=""><span>IFEUCH<small>LOGISTICS</small></span></a>
+<nav><a href="#home">Home</a><a href="#food">What we ship</a><a href="#guide">How it works</a><a href="#faq">FAQs</a></nav>
+<a class="btn" href="#contact">Contact us ↗</a>
+</div></header>
+<main>
+<section class="wrap hero">
+<div>
+<div class="tag">From Lagos, Nigeria</div>
+<h1>A taste of home,<br><em>wherever you are.</em></h1>
+<p>Send the Nigerian foods you grew up with to family and friends abroad. IFEUCH Logistics helps you plan your shipment from Lagos.</p>
+<div class="actions"><button class="btn" data-open>Prepare an enquiry <span>↗</span></button><a href="#guide">How it works ↓</a></div>
+</div>
+<figure><img src="parcel.webp" alt="Illustration of a food parcel with Nigerian pantry staples"><figcaption>🇳🇬 &nbsp; Lagos &nbsp; ┄┄ ✈ &nbsp; Abroad</figcaption></figure>
+</section>
+<section id="food"><div class="wrap">
+<div class="tag">What we ship</div><h2>What’s in your parcel?</h2>
+<p>Here are some foods to ask us about. We’ll need to check your list against the destination’s requirements before you pack.</p>
+<div class="grid">
+<article><h3>Grains & flours</h3><p>Garri, yam flour, rice and beans. Tell us the weight of each bag.</p></article>
+<article><h3>Spices & seeds</h3><p>Egusi, dried pepper and ogbono. Let us know whether they’re whole or ground.</p></article>
+<article><h3>Packaged snacks</h3><p>Chin chin, plantain chips and biscuits. Include the pack size and quantity.</p></article>
+</div></div></section>
+<section id="guide" class="wrap split"><div><div class="tag">How it works</div><h2>From Lagos to<br>your loved ones.</h2><button class="btn" data-open>Prepare an enquiry ↗</button></div>
+<ol><li><h3>Make your food list</h3><p>Include quantities, estimated weight and the city and country you’re sending to.</p></li>
+<li><h3>Check the route and cost</h3><p>Ask us to confirm which items can travel, the shipping price and the estimated arrival date.</p></li>
+<li><h3>Arrange the handover</h3><p>Once you’re happy with the details, agree on packaging and a handover time with our Lagos team.</p></li></ol></section>
+<section id="faq" class="wrap split"><div><div class="tag">FAQs</div><h2>Before you pack</h2></div>
+<div><details><summary>Do you ship to my country?</summary><p>Share the destination city, country and contents. We check availability for each route and food type.</p></details>
+<details><summary>How much does shipping cost?</summary><p>For a quote, include the total weight and box dimensions if you know them. Ask about any additional charges before arranging delivery.</p></details>
+<details><summary>Can I send oils or fresh food?</summary><p>Ask us first. Include the product, how it’s sealed and whether it needs refrigeration. Wait for confirmation before buying or packing it.</p></details>
+<details><summary>Can I send food from outside Nigeria?</summary><p>Our office is in Lagos. Include your departure city and country so we can check whether we can help.</p></details></div></section>
+</main>
+<footer id="contact"><div class="wrap split"><div><div class="tag">Contact us</div><h2>IFEUCH Logistics</h2>Logistics & general supply · Open 24 hours</div>
+<div><h3>Ogudu, Lagos</h3><p>37 Otunba Oladele Boulvard Street, Ogudu Road, near Ogudu Bus Stop, Ogudu, Lagos 105102, Nigeria.</p>
+<a href="https://www.google.com/maps/search/?api=1&query=37+Otunba+Oladele+Boulevard+Ogudu+Lagos+Nigeria" target="_blank" rel="noopener">Find us on Google Maps ↗</a> &nbsp; <a id="chat" hidden>WhatsApp ↗</a></div></div></footer>
+<dialog aria-labelledby="title"><button id="closeBtn" aria-label="Close">×</button>
+<h2 id="title">Shipping enquiry</h2>
+<form><label>Sending from<input required name="origin" value="Lagos, Nigeria"></label>
+<label>Destination city and country<input required name="destination" placeholder="e.g. London, UK"></label>
+<label>Food items and quantities<textarea required name="items" placeholder="e.g. 2 kg of garri, 4 packs of chin chin"></textarea></label>
+<button class="btn">Prepare message</button></form>
+<div id="result" hidden><textarea readonly aria-label="Your message" rows="8"></textarea><p>Your message is ready. Nothing has been sent.</p><button class="btn" id="copy">Copy message</button> <a id="send" hidden>Open WhatsApp ↗</a><button id="edit">Edit details</button></div>
+</dialog>
+</body></html>
