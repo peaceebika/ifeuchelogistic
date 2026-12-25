@@ -18,7 +18,7 @@ get("#edit").onclick = () => {
 form.onsubmit = event => {
   event.preventDefault();
   const data = new FormData(form);
-  message.value = ["Hello IFEUCH Logistics,","From: " + data.get("origin"),
+  message.value = ["Hello Ifeuche Logistic,","From: " + data.get("origin"),
     "To: " + data.get("destination"),"Items: " + data.get("items"),
     "Can you confirm availability, packaging, cost and estimated delivery time?"].join("\n");
   form.hidden = true;
@@ -38,3 +38,20 @@ get("#copy").onclick = async () => {
     get("#copy").textContent = "Use your device’s Copy command";
   }
 };
+
+const menu = get("#menu");
+const closeMenu = () => menu.setAttribute("aria-expanded", "false");
+menu.onclick = () => menu.setAttribute("aria-expanded", String(menu.getAttribute("aria-expanded") !== "true"));
+document.addEventListener("click", event => {
+  if (!menu.contains(event.target)) closeMenu();
+});
+document.addEventListener("focusin", event => {
+  if (!event.target.closest("header")) closeMenu();
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
+    closeMenu();
+    menu.focus();
+  }
+});
+window.matchMedia("(max-width:850px)").addEventListener("change", closeMenu);

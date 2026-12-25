@@ -59,3 +59,24 @@ h1{font-size:min(11.6vw,68px)}
 .brand img{width:42px;height:42px}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* Keep section headings below the persistent navigation. */
+html {scroll-padding-top:104px}
+header {position:sticky;top:0;z-index:20;background:#fffaf1;box-shadow:0 3px 14px #153d3109}
+#menu,.mobileContact {display:none}
+@media(max-width:850px){
+  html {scroll-padding-top:78px}
+  .bar {padding:11px 0;gap:0;flex-wrap:nowrap}
+  .bar>.btn {display:none}
+  #menu {display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#143e32}
+  #menu span,#menu span::before,#menu span::after {display:block;width:21px;height:2px;background:white;border-radius:3px}
+  #menu span {position:relative}
+  #menu span::before,#menu span::after {content:"";position:absolute;top:-6px}
+  #menu span::after {top:6px}
+  #menu[aria-expanded=true] span {background:transparent}
+  #menu[aria-expanded=true] span::before {top:0;transform:rotate(45deg)}
+  #menu[aria-expanded=true] span::after {top:0;transform:rotate(-45deg)}
+  #links {display:none;position:absolute;top:100%;left:0;background:#fffaf1;padding:0 5% 14px;max-height:calc(100dvh - 70px);overflow:auto;box-shadow:0 12px 18px #153d311a}
+  #menu[aria-expanded=true]+#links {display:block}
+  #links a {display:block;font-size:16px;padding:13px 0;border-top:1px solid #153d311c}
+}

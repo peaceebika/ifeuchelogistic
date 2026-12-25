@@ -1,4 +1,4 @@
-# IFEUCH Logistics
+# Ifeuche Logistic
 
 Open this folder in VS Code. Double-click index.html in File Explorer to preview it. No installs or build command required.
 
